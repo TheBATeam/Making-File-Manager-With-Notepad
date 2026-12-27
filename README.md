@@ -4,7 +4,7 @@ File Manager by kvc is an application created with the **simple Notepad** in bat
 # BATCH FILE MANAGER 1.0 BY KVC
 **File Manager** by kvc is an application created with the **simple Notepad** in batch. It shows all hidden or system files/folders and you can easily access them like in your mobile’s **file manager**.
 
-![Renaming a Folder](https://i0.wp.com/www.thebateam.org/wp-content/uploads/2018/12/20-3.png?w=658&ssl=1)
+*[Archived image (Renaming a Folder) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
 It is created for the sake of easiness of user usage and the better handling of resource usage. It uses some of the **cmd plugins** for fulfilling the purpose. I’ve created two versions of this application. As both versions use **fn.dll** for getting input – but 1st version uses the gotoxy **batch plugin**, while 2nd version uses colous plugin.
 
@@ -13,7 +13,7 @@ The reason why, I've used colous in 2nd version is the response time. As the res
 # HOW TO USE FILE MANAGER 1.0? – HELP WINDOW
 You can easily get the **Help window**, whenever you want by simply pressing ‘F1’ key. This File-Manager is **CUI** based. Which means, you can only interact with it via keyboard inputs, no mouse input can be possible with this. You can give it a try, and make a suggestion for improvements and bugs in this first version of File Manager by kvc.
 
-![Help window](https://i1.wp.com/www.thebateam.org/wp-content/uploads/2018/12/20-4.png?resize=768%2C479&ssl=1) 
+*[Archived image (Help window) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]* 
 * Tip: When you run the File manager program - Press 'F1' key for getting help about how to use it.
 
-[Read Full Article](https://i1.wp.com/www.thebateam.org/wp-content/uploads/2018/12/20-4.png?resize=768%2C479&ssl=1)
+[Read Full Article](https://i1.wp.com/https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed).png?resize=768%2C479&ssl=1)

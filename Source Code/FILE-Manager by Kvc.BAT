@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title File Manager - Demo - www.thebateam.org
+Title File Manager - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Mode 80,25
